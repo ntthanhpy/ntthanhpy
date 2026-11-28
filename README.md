@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Dù bên ngoài mệt mỏi, con người bên trong vẫn có thể được đổi mới mỗi ngày.”
+> “Đức tin tạo nên một nền đá vững chắc giữa những biến động.”
 >
-> — **2 Cô Rinh Tô 4:16**
+> — **Thi Thiên 18:2**
 
-<sub>🕒 Cập nhật 29/11/2026 lúc 00:50</sub>
-<!-- quote-id: scripture-104 -->
+<sub>🕒 Cập nhật 29/11/2026 lúc 06:00</sub>
+<!-- quote-id: scripture-024 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
