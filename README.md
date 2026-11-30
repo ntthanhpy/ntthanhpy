@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Scripture today
 
-> “Một phút biết ơn hôm nay có thể dẫn bạn đến một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Who is wise and understanding among you? Let them show it by their good life, by deeds done in the humility that comes from wisdom.”
 >
-> — **Daily Inspiration**
+> — **James 3: 13 NIV**
 
-<sub>🕒 Cập nhật 30/11/2026 lúc 03:59</sub>
-<!-- quote-id: inspiration-168 -->
+<sub>🕒 Cập nhật 30/11/2026 lúc 09:26</sub>
+<!-- quote-id: scripture-155 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
