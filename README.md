@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một lần đứng dậy hôm nay là nền móng của một kết quả lớn hơn điều bạn đang tưởng tượng.”
+> “Đấng Cứu Rỗi muốn ban một đời sống đầy đủ và có ý nghĩa.”
 >
-> — **Daily Inspiration**
+> — **Giăng 10:10**
 
-<sub>🕒 Cập nhật 01/12/2026 lúc 23:50</sub>
-<!-- quote-id: inspiration-124 -->
+<sub>🕒 Cập nhật 02/12/2026 lúc 21:12</sub>
+<!-- quote-id: scripture-087 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
