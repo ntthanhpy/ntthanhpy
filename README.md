@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Đấng Cứu Rỗi muốn ban một đời sống đầy đủ và có ý nghĩa.”
+> “Một bước nhỏ hôm nay sẽ góp phần tạo nên một ngày mai tốt đẹp hơn.”
 >
-> — **Giăng 10:10**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 02/12/2026 lúc 21:12</sub>
-<!-- quote-id: scripture-087 -->
+<sub>🕒 Cập nhật 03/12/2026 lúc 23:42</sub>
+<!-- quote-id: inspiration-011 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
