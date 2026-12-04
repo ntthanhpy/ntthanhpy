@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### ✨ Câu truyền cảm hứng
 
-> “Một lựa chọn có kỷ luật hôm nay sẽ góp phần tạo nên một kết quả lớn hơn điều bạn đang tưởng tượng.”
+> “Một lần lắng nghe thật lòng hôm nay có thể mở ra một con đường mà hôm qua bạn chưa nhìn thấy.”
 >
 > — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 04/12/2026 lúc 16:02</sub>
-<!-- quote-id: inspiration-139 -->
+<sub>🕒 Cập nhật 05/12/2026 lúc 01:10</sub>
+<!-- quote-id: inspiration-203 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
