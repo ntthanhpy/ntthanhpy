@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một lựa chọn có kỷ luật hôm nay đang âm thầm xây nên một cuộc đời có nhiều ý nghĩa hơn.”
+> “Tôn kính cha mẹ là nền tảng của một đời sống có trật tự.”
 >
-> — **Daily Inspiration**
+> — **Xuất Ê Díp Tô Ký 20:12**
 
-<sub>🕒 Cập nhật 05/12/2026 lúc 08:05</sub>
-<!-- quote-id: inspiration-135 -->
+<sub>🕒 Cập nhật 05/12/2026 lúc 16:17</sub>
+<!-- quote-id: scripture-005 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
