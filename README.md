@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Tôn kính cha mẹ là nền tảng của một đời sống có trật tự.”
+> “Đôi khi sự hướng dẫn đến trong một tiếng nói rất nhỏ nhẹ.”
 >
-> — **Xuất Ê Díp Tô Ký 20:12**
+> — **1 Các Vua 19:12**
 
-<sub>🕒 Cập nhật 05/12/2026 lúc 16:17</sub>
-<!-- quote-id: scripture-005 -->
+<sub>🕒 Cập nhật 06/12/2026 lúc 01:13</sub>
+<!-- quote-id: scripture-015 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
