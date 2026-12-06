@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Hãy tích cực tham gia vào những việc tốt bằng ý chí tự nguyện.”
+> “Một lần đứng dậy hôm nay có thể mở ra một kết quả lớn hơn điều bạn đang tưởng tượng.”
 >
-> — **Giáo Lý và Giao Ước 58:27**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 06/12/2026 lúc 14:52</sub>
-<!-- quote-id: scripture-150 -->
+<sub>🕒 Cập nhật 06/12/2026 lúc 23:38</sub>
+<!-- quote-id: inspiration-104 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
