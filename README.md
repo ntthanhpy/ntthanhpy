@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Đôi khi sự hướng dẫn đến trong một tiếng nói rất nhỏ nhẹ.”
+> “Đừng mệt mỏi khi làm điều tốt; bạn đang đặt nền móng cho một công việc lớn.”
 >
-> — **1 Các Vua 19:12**
+> — **Giáo Lý và Giao Ước 64:33**
 
-<sub>🕒 Cập nhật 06/12/2026 lúc 01:13</sub>
-<!-- quote-id: scripture-015 -->
+<sub>🕒 Cập nhật 06/12/2026 lúc 07:19</sub>
+<!-- quote-id: scripture-151 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
