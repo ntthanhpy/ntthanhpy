@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Đừng mệt mỏi khi làm điều tốt; bạn đang đặt nền móng cho một công việc lớn.”
+> “Hãy tích cực tham gia vào những việc tốt bằng ý chí tự nguyện.”
 >
-> — **Giáo Lý và Giao Ước 64:33**
+> — **Giáo Lý và Giao Ước 58:27**
 
-<sub>🕒 Cập nhật 06/12/2026 lúc 07:19</sub>
-<!-- quote-id: scripture-151 -->
+<sub>🕒 Cập nhật 06/12/2026 lúc 14:52</sub>
+<!-- quote-id: scripture-150 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
