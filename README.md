@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một lần lắng nghe thật lòng hôm nay có thể mở ra một ngày mai tốt đẹp hơn.”
+> “Sự bình an thật giúp ta nghỉ ngơi ngay cả khi đời sống chưa hoàn hảo.”
 >
-> — **Daily Inspiration**
+> — **Thi Thiên 4:8**
 
-<sub>🕒 Cập nhật 07/12/2026 lúc 05:58</sub>
-<!-- quote-id: inspiration-201 -->
+<sub>🕒 Cập nhật 07/12/2026 lúc 10:59</sub>
+<!-- quote-id: scripture-023 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
