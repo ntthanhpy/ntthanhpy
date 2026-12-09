@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Thượng Đế có thể nâng đầu ta lên khi tinh thần đang nặng nề.”
+> “Một tấm lòng trong sạch có thể bắt đầu từ lời cầu xin chân thành.”
 >
-> — **Thi Thiên 3:3**
+> — **Thi Thiên 51:10**
 
-<sub>🕒 Cập nhật 09/12/2026 lúc 08:05</sub>
-<!-- quote-id: scripture-022 -->
+<sub>🕒 Cập nhật 09/12/2026 lúc 19:58</sub>
+<!-- quote-id: scripture-033 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
