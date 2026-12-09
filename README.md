@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một lựa chọn có kỷ luật hôm nay có thể mở ra một phiên bản trưởng thành hơn của chính mình.”
+> “Thượng Đế có thể nâng đầu ta lên khi tinh thần đang nặng nề.”
 >
-> — **Daily Inspiration**
+> — **Thi Thiên 3:3**
 
-<sub>🕒 Cập nhật 08/12/2026 lúc 21:57</sub>
-<!-- quote-id: inspiration-127 -->
+<sub>🕒 Cập nhật 09/12/2026 lúc 08:05</sub>
+<!-- quote-id: scripture-022 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
