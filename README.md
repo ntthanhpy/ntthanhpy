@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### ✨ Câu truyền cảm hứng
 
-> “Một lựa chọn có kỷ luật hôm nay có thể mở ra một cuộc đời có nhiều ý nghĩa hơn.”
+> “Một giờ tập trung hôm nay là nền móng của một con đường mà hôm qua bạn chưa nhìn thấy.”
 >
 > — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 10/12/2026 lúc 10:54</sub>
-<!-- quote-id: inspiration-130 -->
+<sub>🕒 Cập nhật 11/12/2026 lúc 01:59</sub>
+<!-- quote-id: inspiration-073 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
