@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### ✨ Câu truyền cảm hứng
 
-> “Một giờ tập trung hôm nay có thể mở ra một phiên bản trưởng thành hơn của chính mình.”
+> “Một lần đứng dậy hôm nay đang âm thầm xây nên một phiên bản trưởng thành hơn của chính mình.”
 >
 > — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 11/12/2026 lúc 16:34</sub>
-<!-- quote-id: inspiration-052 -->
+<sub>🕒 Cập nhật 12/12/2026 lúc 09:55</sub>
+<!-- quote-id: inspiration-107 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
