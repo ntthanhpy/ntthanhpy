@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Hãy kiên trì chạy cuộc đua của mình và bỏ xuống những gánh nặng không cần thiết.”
+> “Một hành động can đảm hôm nay có thể mở ra một con đường mà hôm qua bạn chưa nhìn thấy.”
 >
-> — **Hê Bơ Rơ 12:1**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 13/12/2026 lúc 00:29</sub>
-<!-- quote-id: scripture-120 -->
+<sub>🕒 Cập nhật 13/12/2026 lúc 13:59</sub>
+<!-- quote-id: inspiration-178 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
