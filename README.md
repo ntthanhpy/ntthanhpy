@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một hành động can đảm hôm nay có thể mở ra một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Nghịch cảnh chỉ kéo dài trong một thời gian; hãy giữ lòng trung tín.”
 >
-> — **Daily Inspiration**
+> — **Giáo Lý và Giao Ước 121:7-8**
 
-<sub>🕒 Cập nhật 13/12/2026 lúc 13:59</sub>
-<!-- quote-id: inspiration-178 -->
+<sub>🕒 Cập nhật 14/12/2026 lúc 05:35</sub>
+<!-- quote-id: scripture-154 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
