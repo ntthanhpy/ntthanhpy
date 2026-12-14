@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Nghịch cảnh chỉ kéo dài trong một thời gian; hãy giữ lòng trung tín.”
+> “Đức tin giúp ta nắm giữ điều hy vọng ngay khi chưa nhìn thấy.”
 >
-> — **Giáo Lý và Giao Ước 121:7-8**
+> — **Hê Bơ Rơ 11:1**
 
-<sub>🕒 Cập nhật 14/12/2026 lúc 05:35</sub>
-<!-- quote-id: scripture-154 -->
+<sub>🕒 Cập nhật 14/12/2026 lúc 17:17</sub>
+<!-- quote-id: scripture-119 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
