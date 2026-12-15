@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Đức tin giúp ta nắm giữ điều hy vọng ngay khi chưa nhìn thấy.”
+> “Một lần lắng nghe thật lòng hôm nay đang âm thầm xây nên một kết quả lớn hơn điều bạn đang tưởng tượng.”
 >
-> — **Hê Bơ Rơ 11:1**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 14/12/2026 lúc 17:17</sub>
-<!-- quote-id: scripture-119 -->
+<sub>🕒 Cập nhật 15/12/2026 lúc 14:47</sub>
+<!-- quote-id: inspiration-209 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
