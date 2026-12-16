@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một quyết định đúng hôm nay đang âm thầm xây nên một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Trong cám dỗ, luôn có một lối thoát để ta chọn điều đúng.”
 >
-> — **Daily Inspiration**
+> — **1 Cô Rinh Tô 10:13**
 
-<sub>🕒 Cập nhật 16/12/2026 lúc 21:38</sub>
-<!-- quote-id: inspiration-033 -->
+<sub>🕒 Cập nhật 17/12/2026 lúc 05:25</sub>
+<!-- quote-id: scripture-100 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
