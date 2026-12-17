@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Khi Thượng Đế ở cùng ta, nỗi chống đối không còn quyền lực cuối cùng.”
+> “Hãy kiên trì chạy cuộc đua của mình và bỏ xuống những gánh nặng không cần thiết.”
 >
-> — **Rô Ma 8:31**
+> — **Hê Bơ Rơ 12:1**
 
-<sub>🕒 Cập nhật 17/12/2026 lúc 09:35</sub>
-<!-- quote-id: scripture-097 -->
+<sub>🕒 Cập nhật 17/12/2026 lúc 15:58</sub>
+<!-- quote-id: scripture-120 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
