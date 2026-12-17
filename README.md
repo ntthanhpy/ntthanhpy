@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Cuộc đời bạn có ý nghĩa trước cả khi bạn hiểu hết chính mình.”
+> “Đừng mệt mỏi khi làm điều tốt; bạn đang đặt nền móng cho một công việc lớn.”
 >
-> — **Giê Rê Mi 1:5**
+> — **Giáo Lý và Giao Ước 64:33**
 
-<sub>🕒 Cập nhật 18/12/2026 lúc 03:04</sub>
-<!-- quote-id: scripture-061 -->
+<sub>🕒 Cập nhật 18/12/2026 lúc 06:42</sub>
+<!-- quote-id: scripture-151 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
