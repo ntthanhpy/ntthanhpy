@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Trong cám dỗ, luôn có một lối thoát để ta chọn điều đúng.”
+> “Khi Thượng Đế ở cùng ta, nỗi chống đối không còn quyền lực cuối cùng.”
 >
-> — **1 Cô Rinh Tô 10:13**
+> — **Rô Ma 8:31**
 
-<sub>🕒 Cập nhật 17/12/2026 lúc 05:25</sub>
-<!-- quote-id: scripture-100 -->
+<sub>🕒 Cập nhật 17/12/2026 lúc 09:35</sub>
+<!-- quote-id: scripture-097 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
