@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Đừng mệt mỏi khi làm điều tốt; bạn đang đặt nền móng cho một công việc lớn.”
+> “Khi con người khiêm nhường và quay về điều thiện, sự chữa lành có thể bắt đầu.”
 >
-> — **Giáo Lý và Giao Ước 64:33**
+> — **2 Sử Ký 7:14**
 
-<sub>🕒 Cập nhật 18/12/2026 lúc 06:42</sub>
-<!-- quote-id: scripture-151 -->
+<sub>🕒 Cập nhật 18/12/2026 lúc 09:51</sub>
+<!-- quote-id: scripture-016 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
