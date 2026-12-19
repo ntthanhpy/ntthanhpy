@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một bước nhỏ hôm nay sẽ góp phần tạo nên một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Đừng mang gánh nặng một mình; hãy trao nó cho Thượng Đế.”
 >
-> — **Daily Inspiration**
+> — **Thi Thiên 55:22**
 
-<sub>🕒 Cập nhật 20/12/2026 lúc 01:38</sub>
-<!-- quote-id: inspiration-013 -->
+<sub>🕒 Cập nhật 20/12/2026 lúc 04:46</sub>
+<!-- quote-id: scripture-034 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
