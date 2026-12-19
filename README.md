@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Tình yêu có khả năng che phủ và chữa lành nhiều tổn thương.”
+> “Một quyết định đúng hôm nay là nền móng của một kết quả lớn hơn điều bạn đang tưởng tượng.”
 >
-> — **Châm Ngôn 10:12**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 19/12/2026 lúc 15:11</sub>
-<!-- quote-id: scripture-043 -->
+<sub>🕒 Cập nhật 19/12/2026 lúc 21:24</sub>
+<!-- quote-id: inspiration-049 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
