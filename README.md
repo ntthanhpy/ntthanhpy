@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Mỗi ngày đều là một cơ hội để chọn điều mình sẽ phụng sự.”
+> “Hãy tìm kiếm sự học hỏi bằng cả nghiên cứu lẫn đức tin.”
 >
-> — **Giô Suê 24:15**
+> — **Giáo Lý và Giao Ước 88:118**
 
-<sub>🕒 Cập nhật 21/12/2026 lúc 02:40</sub>
-<!-- quote-id: scripture-010 -->
+<sub>🕒 Cập nhật 21/12/2026 lúc 05:54</sub>
+<!-- quote-id: scripture-153 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
