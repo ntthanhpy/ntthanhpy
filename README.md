@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Sự yếu đuối có thể trở thành sức mạnh khi ta khiêm nhường.”
+> “Mỗi ngày đều là một cơ hội để chọn điều mình sẽ phụng sự.”
 >
-> — **Ê The 12:27**
+> — **Giô Suê 24:15**
 
-<sub>🕒 Cập nhật 20/12/2026 lúc 22:55</sub>
-<!-- quote-id: scripture-140 -->
+<sub>🕒 Cập nhật 21/12/2026 lúc 02:40</sub>
+<!-- quote-id: scripture-010 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
