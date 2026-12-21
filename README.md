@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một quyết định đúng hôm nay có thể mở ra một cuộc đời có nhiều ý nghĩa hơn.”
+> “Đức tin tạo nên một nền đá vững chắc giữa những biến động.”
 >
-> — **Daily Inspiration**
+> — **Thi Thiên 18:2**
 
-<sub>🕒 Cập nhật 22/12/2026 lúc 00:30</sub>
-<!-- quote-id: inspiration-030 -->
+<sub>🕒 Cập nhật 22/12/2026 lúc 06:51</sub>
+<!-- quote-id: scripture-024 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
