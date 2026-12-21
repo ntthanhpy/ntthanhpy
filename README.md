@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Điều bạn trân quý sẽ dần định hình tấm lòng bạn.”
+> “Một bước nhỏ hôm nay có thể dẫn bạn đến một ngày mai tốt đẹp hơn.”
 >
-> — **Ma Thi Ơ 6:21**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 21/12/2026 lúc 08:38</sub>
-<!-- quote-id: scripture-072 -->
+<sub>🕒 Cập nhật 21/12/2026 lúc 14:58</sub>
+<!-- quote-id: inspiration-016 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
