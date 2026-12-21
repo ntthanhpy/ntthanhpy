@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Hãy tìm kiếm sự học hỏi bằng cả nghiên cứu lẫn đức tin.”
+> “Điều bạn trân quý sẽ dần định hình tấm lòng bạn.”
 >
-> — **Giáo Lý và Giao Ước 88:118**
+> — **Ma Thi Ơ 6:21**
 
-<sub>🕒 Cập nhật 21/12/2026 lúc 05:54</sub>
-<!-- quote-id: scripture-153 -->
+<sub>🕒 Cập nhật 21/12/2026 lúc 08:38</sub>
+<!-- quote-id: scripture-072 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
