@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### ✨ Câu truyền cảm hứng
 
-> “Một quyết định đúng hôm nay sẽ góp phần tạo nên một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Một lần đứng dậy hôm nay có thể mở ra một con đường mà hôm qua bạn chưa nhìn thấy.”
 >
 > — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 23/12/2026 lúc 01:30</sub>
-<!-- quote-id: inspiration-038 -->
+<sub>🕒 Cập nhật 23/12/2026 lúc 06:36</sub>
+<!-- quote-id: inspiration-103 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
