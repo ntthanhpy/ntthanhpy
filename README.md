@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Hãy trang bị đời sống thuộc linh để đứng vững trước điều xấu.”
+> “Một quyết định đúng hôm nay sẽ góp phần tạo nên một con đường mà hôm qua bạn chưa nhìn thấy.”
 >
-> — **Ê Phê Sô 6:11**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 22/12/2026 lúc 18:56</sub>
-<!-- quote-id: scripture-111 -->
+<sub>🕒 Cập nhật 23/12/2026 lúc 01:30</sub>
+<!-- quote-id: inspiration-038 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
