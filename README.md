@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một hành động can đảm hôm nay sẽ góp phần tạo nên một con đường mà hôm qua bạn chưa nhìn thấy.”
+> “Hãy dừng lại đủ lâu để nhận biết quyền năng của Thượng Đế.”
 >
-> — **Daily Inspiration**
+> — **Thi Thiên 46:10**
 
-<sub>🕒 Cập nhật 23/12/2026 lúc 10:44</sub>
-<!-- quote-id: inspiration-188 -->
+<sub>🕒 Cập nhật 23/12/2026 lúc 17:59</sub>
+<!-- quote-id: scripture-032 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
