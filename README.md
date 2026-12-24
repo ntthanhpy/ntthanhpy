@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Thượng Đế có thể ban một tấm lòng mới và một tinh thần mới.”
+> “Khi Thượng Đế dẫn dắt, ta không cần sống trong nỗi thiếu thốn.”
 >
-> — **Ê Xê Chi Ên 36:26**
+> — **Thi Thiên 23:1**
 
-<sub>🕒 Cập nhật 24/12/2026 lúc 16:32</sub>
-<!-- quote-id: scripture-066 -->
+<sub>🕒 Cập nhật 24/12/2026 lúc 23:53</sub>
+<!-- quote-id: scripture-025 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
