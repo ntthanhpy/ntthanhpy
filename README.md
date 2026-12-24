@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Khi Thượng Đế dẫn dắt, ta không cần sống trong nỗi thiếu thốn.”
+> “Người kiên định trong điều tốt lành sẽ sinh trái đúng mùa.”
 >
-> — **Thi Thiên 23:1**
+> — **Thi Thiên 1:3**
 
-<sub>🕒 Cập nhật 24/12/2026 lúc 23:53</sub>
-<!-- quote-id: scripture-025 -->
+<sub>🕒 Cập nhật 25/12/2026 lúc 04:41</sub>
+<!-- quote-id: scripture-021 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
