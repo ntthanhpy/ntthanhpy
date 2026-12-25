@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Người kiên định trong điều tốt lành sẽ sinh trái đúng mùa.”
+> “Hãy tự mình trải nghiệm sự tốt lành của Thượng Đế.”
 >
-> — **Thi Thiên 1:3**
+> — **Thi Thiên 34:8**
 
-<sub>🕒 Cập nhật 25/12/2026 lúc 04:41</sub>
-<!-- quote-id: scripture-021 -->
+<sub>🕒 Cập nhật 25/12/2026 lúc 08:56</sub>
+<!-- quote-id: scripture-029 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
