@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Mỗi ngày đều là một cơ hội để chọn điều mình sẽ phụng sự.”
+> “Trong cám dỗ, luôn có một lối thoát để ta chọn điều đúng.”
 >
-> — **Giô Suê 24:15**
+> — **1 Cô Rinh Tô 10:13**
 
-<sub>🕒 Cập nhật 25/12/2026 lúc 22:51</sub>
-<!-- quote-id: scripture-010 -->
+<sub>🕒 Cập nhật 26/12/2026 lúc 03:57</sub>
+<!-- quote-id: scripture-100 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
