@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Hãy tự mình trải nghiệm sự tốt lành của Thượng Đế.”
+> “Ta có thể lập kế hoạch, nhưng Thượng Đế vẫn có thể điều chỉnh từng bước.”
 >
-> — **Thi Thiên 34:8**
+> — **Châm Ngôn 16:9**
 
-<sub>🕒 Cập nhật 25/12/2026 lúc 08:56</sub>
-<!-- quote-id: scripture-029 -->
+<sub>🕒 Cập nhật 25/12/2026 lúc 15:21</sub>
+<!-- quote-id: scripture-046 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
