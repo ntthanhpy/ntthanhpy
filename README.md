@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Ta có thể lập kế hoạch, nhưng Thượng Đế vẫn có thể điều chỉnh từng bước.”
+> “Mỗi ngày đều là một cơ hội để chọn điều mình sẽ phụng sự.”
 >
-> — **Châm Ngôn 16:9**
+> — **Giô Suê 24:15**
 
-<sub>🕒 Cập nhật 25/12/2026 lúc 15:21</sub>
-<!-- quote-id: scripture-046 -->
+<sub>🕒 Cập nhật 25/12/2026 lúc 22:51</sub>
+<!-- quote-id: scripture-010 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
