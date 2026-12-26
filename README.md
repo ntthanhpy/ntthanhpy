@@ -14,12 +14,12 @@
 <!-- DAILY_QUOTE:START -->
 ### 📖 Câu thánh thư hôm nay
 
-> “Trong cám dỗ, luôn có một lối thoát để ta chọn điều đúng.”
+> “Đừng để lòng bối rối; hãy tiếp tục tin cậy.”
 >
-> — **1 Cô Rinh Tô 10:13**
+> — **Giăng 14:1**
 
-<sub>🕒 Cập nhật 26/12/2026 lúc 03:57</sub>
-<!-- quote-id: scripture-100 -->
+<sub>🕒 Cập nhật 26/12/2026 lúc 07:46</sub>
+<!-- quote-id: scripture-089 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
