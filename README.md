@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Đừng để lòng bối rối; hãy tiếp tục tin cậy.”
+> “Một lời tử tế hôm nay là nền móng của một cuộc đời có nhiều ý nghĩa hơn.”
 >
-> — **Giăng 14:1**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 26/12/2026 lúc 07:46</sub>
-<!-- quote-id: scripture-089 -->
+<sub>🕒 Cập nhật 26/12/2026 lúc 13:49</sub>
+<!-- quote-id: inspiration-100 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
