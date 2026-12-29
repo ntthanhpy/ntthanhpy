@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Khi Thượng Đế dẫn dắt, ta không cần sống trong nỗi thiếu thốn.”
+> “Một phút biết ơn hôm nay đang âm thầm xây nên một ngày mai tốt đẹp hơn.”
 >
-> — **Thi Thiên 23:1**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 29/12/2026 lúc 03:58</sub>
-<!-- quote-id: scripture-025 -->
+<sub>🕒 Cập nhật 29/12/2026 lúc 10:26</sub>
+<!-- quote-id: inspiration-156 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
