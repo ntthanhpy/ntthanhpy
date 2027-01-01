@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### ✨ Câu truyền cảm hứng
+### 📖 Câu thánh thư hôm nay
 
-> “Một phút biết ơn hôm nay có thể mở ra một phiên bản trưởng thành hơn của chính mình.”
+> “Con người hiện hữu để có được niềm vui.”
 >
-> — **Daily Inspiration**
+> — **2 Nê Phi 2:25**
 
-<sub>🕒 Cập nhật 01/01/2027 lúc 05:21</sub>
-<!-- quote-id: inspiration-152 -->
+<sub>🕒 Cập nhật 01/01/2027 lúc 09:56</sub>
+<!-- quote-id: scripture-127 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
