@@ -12,14 +12,14 @@
 [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ntthanhpy&langs_count=8&theme=great-gatsby)](https://github.com/ntthanhpy)
 
 <!-- DAILY_QUOTE:START -->
-### 📖 Câu thánh thư hôm nay
+### ✨ Câu truyền cảm hứng
 
-> “Sự đổi mới trong tâm trí sẽ dẫn đến một đời sống được biến đổi.”
+> “Một bước nhỏ hôm nay là nền móng của một kết quả lớn hơn điều bạn đang tưởng tượng.”
 >
-> — **Rô Ma 12:2**
+> — **Daily Inspiration**
 
-<sub>🕒 Cập nhật 02/01/2027 lúc 06:54</sub>
-<!-- quote-id: scripture-098 -->
+<sub>🕒 Cập nhật 02/01/2027 lúc 10:47</sub>
+<!-- quote-id: inspiration-024 -->
 <!-- DAILY_QUOTE:END -->
 
 - Updating
